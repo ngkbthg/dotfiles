@@ -1,0 +1,240 @@
+# Umbriel configuration (migrated from mangowc)
+# Validate with: umbriel config validate
+
+[include.optional]
+files = ["noctalia.toml"]
+
+# ==============================================================================
+# General & Environment
+
+[general]
+mod_key = "Super"
+autostart = ["noctalia", "foot --server"]
+
+[environment]
+QT_QPA_PLATFORMTHEME = "qt5ct"
+QT_QPA_PLATFORMTHEME_QT6 = "qt6ct"
+
+# ==============================================================================
+# Outputs
+
+[output.DP-1]
+mode = "1920x1080@144"
+position = [0, 0]
+scale = 1.0
+transform = "normal"
+vrr = "disabled"
+tearing = true
+
+[output.HDMI-A-1]
+mode = "1366x768@59.964001"
+position = [1920, 0]
+transform = "normal"
+vrr = "disabled"
+tearing = true
+
+# ==============================================================================
+# Input & Cursor
+
+[input.cursor]
+theme = "Bibata-Modern-Classic-Gruvbox"
+size = 20
+
+[input.keyboard]
+numlock_toggle = true
+# layout = "us"
+
+# ==============================================================================
+# Appearance & Animation
+
+[appearance]
+border_width = 1
+corner_radius = 0
+
+[appearance.blur]
+enabled = true
+optimized = true
+passes = 2
+radius = 4
+noise = 0.04
+brightness = 0.9
+contrast = 0.9
+saturation = 1.2
+
+[appearance.shadow]
+enabled = false
+
+[animation]
+enabled = true
+
+[animation.beziers]
+open_close = [0.87, 0.0, 0.13, 1.0]
+move_tag = [0.46, 1.0, 0.29, 1.0]
+
+[animation.windows_in]
+enabled = true
+style = "zoom"
+scale = 0.1
+duration_ms = 100
+curve = "open_close"
+
+[animation.windows_out]
+enabled = true
+style = "zoom"
+scale = 0.5
+duration_ms = 400
+curve = "open_close"
+
+[animation.windows_move]
+enabled = true
+duration_ms = 300
+curve = "move_tag"
+
+[animation.workspaces]
+enabled = true
+style = "slide"
+duration_ms = 300
+curve = "move_tag"
+
+[animation.windows_opacity]
+enabled = false
+
+[animation.layers]
+enabled = false
+
+# ==============================================================================
+# Layout
+
+[layout]
+mode = "scrolling"
+gap = 2
+extent_presets = [0.5, 0.8, 1.0]
+
+[layout.master]
+new_becomes_master = true
+default_width_fraction = 0.55
+
+[layout.scrolling]
+default_extent_fraction = 0.8
+
+# ==============================================================================
+# Window & Layer Rules
+
+[[window_rule]]
+blur = true
+
+[[window_rule]]
+match.app_id = "^[Ss]team$"
+default_floating = true
+
+[[window_rule]]
+match.title = "^Steam$"
+default_floating = false
+
+[[window_rule]]
+match.app_id = "^steam$"
+match.title = "^Steam Settings$"
+default_floating = true
+
+[[layer_rule]]
+match.namespace = "^selection$"
+blur = false
+
+# ==============================================================================
+# Keybinds
+
+[keybinds]
+# Applications
+"Mod+Return" = { action = "spawn footclient", repeat = false }
+"Mod+E" = { action = "spawn luciole", repeat = false }
+"Mod+W" = { action = "spawn waterfox", repeat = false }
+"Mod+M" = { action = "spawn spotify", repeat = false }
+"Mod+X" = { action = "spawn footclient -N helix", repeat = false }
+"Mod+A" = { action = "spawn antigravity", repeat = false }
+"Mod+L" = { action = "spawn localsend", repeat = false }
+"Mod+Q" = { action = "window-close", repeat = false }
+
+# Noctalia
+"Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+S" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
+"Mod+Shift+S" = { action = "spawn noctalia msg settings-toggle", repeat = false }
+"Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
+"Mod+Shift+Q" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+
+# Screenshots
+"Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"Shift+Print" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
+"Alt+Print" = { action = "spawn noctalia msg screenshot-fullscreen all", repeat = false }
+
+# Reload config
+"Mod+R" = { action = "config-reload", repeat = false }
+
+# Audio & Brightness
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+# Focus & Swap
+"Mod+Tab" = "window-focus-next"
+"Mod+Left" = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+"Mod+Up" = "window-focus-up"
+"Mod+Down" = "window-focus-down"
+"Mod+Shift+Up" = "window-swap-up"
+"Mod+Shift+Down" = "window-swap-down"
+"Mod+Shift+Left" = "window-swap-left"
+"Mod+Shift+Right" = "window-swap-right"
+"Alt+Tab" = "window-focus-next"
+"Alt+Shift+Tab" = "window-focus-previous"
+
+# Window state & layout
+"Mod+T" = { action = "window-toggle-floating", repeat = false }
+"Mod+F" = { action = "window-toggle-maximize-to-edges", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+I" = { action = "window-minimize", repeat = false }
+"Mod+Shift+I" = { action = "window-restore-minimized", repeat = false }
+"Mod+O" = { action = "overview-toggle", repeat = false }
+"Mod+Z" = { action = "scratchpad-toggle", repeat = false }
+"Mod+N" = { action = "workspace-set-layout toggle dwindle master scrolling", repeat = false }
+
+# Workspaces
+"Mod+1" = "workspace-switch 1"
+"Mod+2" = "workspace-switch 2"
+"Mod+3" = "workspace-switch 3"
+"Mod+4" = "workspace-switch 4"
+"Mod+5" = "workspace-switch 5"
+"Mod+6" = "workspace-switch 6"
+"Mod+7" = "workspace-switch 7"
+"Mod+8" = "workspace-switch 8"
+"Mod+9" = "workspace-switch 9"
+
+"Mod+Shift+1" = "window-move-to-workspace 1"
+"Mod+Shift+2" = "window-move-to-workspace 2"
+"Mod+Shift+3" = "window-move-to-workspace 3"
+"Mod+Shift+4" = "window-move-to-workspace 4"
+"Mod+Shift+5" = "window-move-to-workspace 5"
+"Mod+Shift+6" = "window-move-to-workspace 6"
+"Mod+Shift+7" = "window-move-to-workspace 7"
+"Mod+Shift+8" = "window-move-to-workspace 8"
+"Mod+Shift+9" = "window-move-to-workspace 9"
+
+# Monitors
+"Mod+Alt+Left" = "window-move-to-output-left"
+"Mod+Alt+Right" = "window-move-to-output-right"
+
+# Move & Resize
+"Ctrl+Shift+Up" = "window-move-by 0 -50"
+"Ctrl+Shift+Down" = "window-move-by 0 50"
+"Ctrl+Shift+Left" = "window-move-by -50 0"
+"Ctrl+Shift+Right" = "window-move-by 50 0"
+
+"Ctrl+Alt+Up" = "window-modify-height-down -0.05"
+"Ctrl+Alt+Down" = "window-modify-height-down 0.05"
+"Ctrl+Alt+Left" = "window-modify-width-right -0.05"
+"Ctrl+Alt+Right" = "window-modify-width-right 0.05"
+
+# Wheel
+"Mod+WheelUp" = "window-focus-left"
+"Mod+WheelDown" = "window-focus-right"

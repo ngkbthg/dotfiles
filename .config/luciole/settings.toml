@@ -1,0 +1,21 @@
+schema_version = 1
+
+[browser]
+always_show_status_bar = true
+corner_radius_scale = 0.0
+directories_first = true
+filename_truncation = "end"
+grid_icon_size = 64
+group_by = "none"
+hidden_last = false
+miller_column_width = 354
+preview_width = 315
+reduce_animations = true
+show_hidden = true
+show_sidebar = true
+sidebar_width = 171
+sort_by = "modified"
+sort_descending = true
+terminal_command = "footclient"
+thumbnail_policy = "all"
+view_mode = "grid"

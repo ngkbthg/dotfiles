@@ -1,0 +1,7 @@
+theme = "gruvbox-material"
+[editor.indent-guides]
+render = true             
+character = "│"           
+skip-levels = 0           
+[editor.file-picker]
+hidden = false
