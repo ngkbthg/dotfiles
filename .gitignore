@@ -47,6 +47,10 @@
 !.config/xsettingsd/
 !.config/xsettingsd/**
 
+# Whitelist Waterfox CSS, Sidebery CSS, and Firefox Color link
+!waterfox/
+!waterfox/**
+
 # Re-ignore runtime/cache/junk files inside whitelisted folders
 *.bak
 *.tmp

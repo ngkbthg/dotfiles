@@ -1,0 +1,78 @@
+* { border-radius: 0 !important; }
+@-moz-document url-prefix("about:") {
+  :root {
+    color-scheme: dark !important;
+    --in-content-page-background: #282828 !important;
+    --in-content-page-color: #d4be98 !important;
+    --in-content-text-color: #d4be98 !important;
+    --in-content-deemphasized-text: #928374 !important;
+    --in-content-box-background: #32302f !important;
+    --in-content-box-background-hover: #45403d !important;
+    --in-content-box-background-active: #5a524c !important;
+    --in-content-box-border-color: #5a524c !important;
+    --in-content-border-color: #5a524c !important;
+    --in-content-border-focus: #a9b665 !important;
+    --in-content-focus-outline-color: #a9b665 !important;
+    --in-content-accent-color: #a9b665 !important;
+    --in-content-accent-color-hover: #b8c373 !important;
+    --in-content-accent-color-active: #8c9a52 !important;
+    --in-content-link-color: #a9b665 !important;
+    --in-content-link-color-hover: #b8c373 !important;
+    --in-content-link-color-active: #8c9a52 !important;
+    --in-content-button-background: #45403d !important;
+    --in-content-button-background-hover: #5a524c !important;
+    --in-content-button-text-color: #ddc7a1 !important;
+    --in-content-primary-button-background: #a9b665 !important;
+    --in-content-primary-button-background-hover: #b8c373 !important;
+    --in-content-primary-button-background-active: #8c9a52 !important;
+    --in-content-primary-button-text-color: #1d2021 !important;
+    --in-content-item-selected: #a9b665 !important;
+    --in-content-item-selected-text: #1d2021 !important;
+    --background-color-canvas: #282828 !important;
+    --background-color-box: #32302f !important;
+    --text-color: #d4be98 !important;
+    --text-color-deemphasized: #928374 !important;
+    --link-color: #a9b665 !important;
+    --link-color-hover: #b8c373 !important;
+    --border-color: #5a524c !important;
+    --border-color-selected: #a9b665 !important;
+    --color-accent-primary: #a9b665 !important;
+    --color-accent-primary-hover: #b8c373 !important;
+    --color-accent-primary-active: #8c9a52 !important;
+    --icon-color-accent: #a9b665 !important;
+    --newtab-background-color: #282828 !important;
+    --newtab-background-color-secondary: #32302f !important;
+    --newtab-text-primary-color: #d4be98 !important;
+    --newtab-primary-action-background: #a9b665 !important;
+    --newtab-element-hover-color: #45403d !important;
+    --newtab-border-color: #5a524c !important;
+  }
+
+  html,
+  body {
+    background: #282828 !important;
+    color: #d4be98 !important;
+  }
+
+  a {
+    color: #a9b665 !important;
+  }
+
+  ::selection {
+    background: #a9b665 !important;
+    color: #1d2021 !important;
+  }
+
+  input:focus,
+  textarea:focus,
+  select:focus {
+    outline: 2px solid #a9b665 !important;
+  }
+
+  input[type="checkbox"],
+  input[type="radio"],
+  input[type="range"],
+  progress {
+    accent-color: #a9b665 !important;
+  }
+}

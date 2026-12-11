@@ -1,0 +1,8 @@
+#sidebar-panel-header,
+#sidebar-header {
+  display: none !important;
+}
+#TabsToolbar {
+  visibility: collapse !important;
+}
+* { border-radius: 0 !important; }
