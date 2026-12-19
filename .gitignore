@@ -51,6 +51,10 @@
 !waterfox/
 !waterfox/**
 
+# Whitelist pekwm config and theme
+!.pekwm/
+!.pekwm/**
+
 # Re-ignore runtime/cache/junk files inside whitelisted folders
 *.bak
 *.tmp
@@ -61,3 +65,6 @@
 .config/gtk-3.0/bookmarks
 .config/psd/.psd-session
 .config/psd/.psd.conf
+.pekwm/history
+.pekwm/themes-v1.csv
+.pekwm/themes-v1.csv.stamp

@@ -1,0 +1,234 @@
+# Gruvbox Material Dark theme for pekwm
+
+Version = "3"
+
+Require {
+	Templates = "True"
+}
+
+$FONT="Roboto Mono:size=10"
+
+$BRD_F="Solid #a9b665 1x1"
+$BRD_U="Solid #7c6f64 1x1"
+
+Background {
+	Texture = "LinesAngle 31% 123 #1b1b1b #202020 #282828 #2c2a29 #32302f #282828"
+}
+
+Define = "Border" {
+	Focused {
+		TopLeft = "$BRD_F"
+		Top = "$BRD_F"
+		TopRight = "$BRD_F"
+		Left = "$BRD_F"
+		Right = "$BRD_F"
+		BottomLeft = "$BRD_F"
+		Bottom = "$BRD_F"
+		BottomRight = "$BRD_F"
+	}
+	Unfocused {
+		TopLeft = "$BRD_U"
+		Top = "$BRD_U"
+		TopRight = "$BRD_U"
+		Left = "$BRD_U"
+		Right = "$BRD_U"
+		BottomLeft = "$BRD_U"
+		Bottom = "$BRD_U"
+		BottomRight = "$BRD_U"
+	}
+}
+
+Define = "BaseDecor" {
+	Height = "24"
+	HeightAdapt = "False"
+
+	Pad = "3 3 8 8"
+
+	WidthMin = "1"
+	WidthMax = "100"
+	WidthSymetric = "False"
+
+	Focused = "Empty"
+	Unfocused = "Empty"
+
+	Tab {
+		Focused = "Image tab-f.xpm#Tiled"
+		FocusedSelected = "Image tab-fs.xpm#Tiled"
+		Unfocused = "Image tab-u.xpm#Tiled"
+		UnfocusedSelected = "Image tab-us.xpm#Tiled"
+	}
+	Separator {
+		Focused = "Solid #a9b665 1x24"
+		Unfocused = "Solid #7c6f64 1x24"
+	}
+	Font {
+		Focused = "$FONT#Center"
+	}
+	FontColor {
+		Focused = "#d4be98"
+		FocusedSelected = "#a9b665"
+		Unfocused = "#928374"
+		UnfocusedSelected = "#a89984"
+	}
+	Border {
+		@Border
+	}
+	Buttons {
+		Left = "LeftBorder" {
+			Focused = "Solid #a9b665 1x24"
+			Unfocused = "Solid #7c6f64 1x24"
+			Pressed = "Solid #a9b665 1x24"
+			Button = "1" { Actions = "None" }
+		}
+		Right = "RightBorder" {
+			Focused = "Solid #a9b665 1x24"
+			Unfocused = "Solid #7c6f64 1x24"
+			Pressed = "Solid #a9b665 1x24"
+			Button = "1" { Actions = "None" }
+		}
+	}
+}
+
+Define = "EmptyDecor" {
+	Height = "0"
+	Pad = "0 0 0 0"
+	Focused = "Empty"
+	Unfocused = "Empty"
+	Tab {
+		Focused = "Empty"
+		FocusedSelected = "Empty"
+		Unfocused = "Empty"
+		UnfocusedSelected = "Empty"
+	}
+	Separator {
+		Focused = "Empty"
+		Unfocused = "Empty"
+	}
+	Font {
+		Focused = "Empty"
+	}
+	FontColor {
+		Focused = "Empty"
+		FocusedSelected = "Empty"
+		Unfocused = "Empty"
+		UnfocusedSelected = "Empty"
+	}
+}
+
+Define = "NoTitlebarDecor" {
+	@EmptyDecor
+	Border {
+		@Border
+	}
+}
+
+Decor = "DEFAULT" {
+	@BaseDecor
+}
+
+Decor = "REMOTE" {
+	@BaseDecor
+
+	Tab {
+		Focused = "Image tab-remote-f.xpm#Tiled"
+		FocusedSelected = "Image tab-remote-fs.xpm#Tiled"
+	}
+	FontColor {
+		Focused = "#d8a657"
+	}
+}
+
+Decor = "WARNING" {
+	@BaseDecor
+
+	Tab {
+		Focused = "Image tab-warn-f.xpm#Tiled"
+		FocusedSelected = "Image tab-warn-fs.xpm#Tiled"
+	}
+	FontColor {
+		Focused = "#ea6962"
+	}
+}
+
+Decor = "MENU" {
+	@BaseDecor
+}
+
+Decor = "INPUTDIALOG" {
+	@NoTitlebarDecor
+}
+
+Decor = "WORKSPACEINDICATOR" {
+	@NoTitlebarDecor
+}
+
+Harbour {
+	Texture = "SolidRaised #282828 #3c3836 #1b1b1b 1 0"
+}
+
+Menu {
+	Pad = "2 2 4 4"
+	Focused {
+		Font = "$FONT"
+		Background = "Solid #282828"
+		Item = "Solid #282828 1 0"
+		Separator = "Solid #504945 0x1"
+		Arrow = "Solid #a9b665 4x4"
+		Text = "#d4be98"
+	}
+	Unfocused {
+		Font = "$FONT"
+		Background = "Solid #282828"
+		Item = "Solid #282828 1 0"
+		Separator = "Solid #3c3836 0x1"
+		Arrow = "Solid #7c6f64 4x4"
+		Text = "#928374"
+	}
+	Selected {
+		Font = "$FONT"
+		Background = "Solid #3c3836"
+		Item = "Solid #3c3836 1 0"
+		Separator = "Solid #504945 0x1"
+		Arrow = "Solid #a9b665 4x4"
+		Text = "#a9b665"
+	}
+}
+
+CmdDialog {
+	Font = "$FONT"
+	Texture = "Solid #282828"
+	Text = "#d4be98"
+}
+
+Panel {
+	Background = "Solid #282828"
+	BackgroundOpacity = "95"
+	Focused {
+		Font = "$FONT#Center"
+		Color = "#a9b665"
+	}
+	Unfocused {
+		Font = "$FONT#Center"
+		Color = "#d4be98"
+	}
+	Iconified {
+		Font = "$FONT#Center"
+		Color = "#928374"
+	}
+}
+
+Status {
+	Font = "$FONT#Center"
+	Texture = "Solid #282828"
+	Text = "#d4be98"
+}
+
+WorkspaceIndicator {
+	Font = "$FONT#Center"
+	Background = "Solid #282828"
+	Workspace = "Solid #3c3836"
+	WorkspaceActive = "Solid #a9b665"
+	Text = "#d4be98"
+	EdgePadding = "5"
+	WorkspacePadding = "2"
+}
