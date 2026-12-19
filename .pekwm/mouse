@@ -23,5 +23,6 @@ Client {
 }
 
 FrameTitle {
+	Motion = "1" { Threshold = "4"; Actions = "GroupingDrag True" }
 	Motion = "Mod4 3" { Actions = "Resize" }
 }
