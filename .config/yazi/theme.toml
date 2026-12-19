@@ -1,0 +1,145 @@
+# Gruvbox Material Dark Medium (squared corners)
+
+[mgr]
+cwd = { fg = "#89b482" }
+
+# Find
+find_keyword  = { fg = "#d8a657", bold = true, italic = true, underline = true }
+find_position = { fg = "#d3869b", bg = "reset", bold = true, italic = true }
+
+# Symlink
+symlink_target = { italic = true }
+
+# Marker
+marker_copied   = { fg = "#a9b665", bg = "#a9b665" }
+marker_cut      = { fg = "#ea6962", bg = "#ea6962" }
+marker_marked   = { fg = "#89b482", bg = "#89b482" }
+marker_selected = { fg = "#d8a657", bg = "#d8a657" }
+marker_symbol   = "│"
+
+# Count
+count_copied   = { fg = "#282828", bg = "#a9b665" }
+count_cut      = { fg = "#282828", bg = "#ea6962" }
+count_selected = { fg = "#282828", bg = "#d8a657" }
+
+# Border
+border_symbol = "│"
+border_style  = { fg = "#7c6f64" }
+
+[tabs]
+active    = { fg = "#282828", bg = "#d8a657", bold = true }
+inactive  = { fg = "#d4be98", bg = "#3c3836" }
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+[mode]
+normal_main = { fg = "#282828", bg = "#a9b665", bold = true }
+normal_alt  = { fg = "#d4be98", bg = "#3c3836" }
+
+select_main = { fg = "#282828", bg = "#d8a657", bold = true }
+select_alt  = { fg = "#d4be98", bg = "#3c3836" }
+
+unset_main  = { fg = "#282828", bg = "#ea6962", bold = true }
+unset_alt   = { fg = "#d4be98", bg = "#3c3836" }
+
+[indicator]
+parent  = { bg = "#3c3836" }
+current = { bg = "#504945", bold = true }
+preview = { underline = true }
+padding = { open = "█", close = "█" }
+
+[status]
+overall   = {}
+sep_left  = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+# Permissions
+perm_sep   = { fg = "#7c6f64" }
+perm_type  = { fg = "#a9b665" }
+perm_read  = { fg = "#d8a657" }
+perm_write = { fg = "#ea6962" }
+perm_exec  = { fg = "#89b482" }
+
+# Progress
+progress_label  = { fg = "#d4be98", bold = true }
+progress_normal = { fg = "#a9b665", bg = "#3c3836" }
+progress_error  = { fg = "#ea6962", bg = "#3c3836" }
+
+[which]
+border          = { fg = "#d8a657" }
+cols            = 3
+mask            = { bg = "#1d2021" }
+cand            = { fg = "#89b482" }
+rest            = { fg = "#928374" }
+desc            = { fg = "#d3869b" }
+separator       = "  "
+separator_style = { fg = "#7c6f64" }
+
+[confirm]
+border  = { fg = "#d8a657" }
+title   = { fg = "#d8a657", bold = true }
+body    = { fg = "#d4be98" }
+list    = { fg = "#d4be98" }
+btn_yes = { fg = "#282828", bg = "#a9b665", bold = true }
+btn_no  = { fg = "#d4be98", bg = "#3c3836" }
+
+[spot]
+border   = { fg = "#d8a657" }
+title    = { fg = "#d8a657", bold = true }
+tbl_col  = { fg = "#7daea3" }
+tbl_cell = { fg = "#282828", bg = "#d8a657", bold = true }
+
+[notify]
+title_info  = { fg = "#a9b665" }
+title_warn  = { fg = "#d8a657" }
+title_error = { fg = "#ea6962" }
+
+[pick]
+border   = { fg = "#d8a657" }
+active   = { fg = "#d3869b", bold = true }
+inactive = { fg = "#d4be98" }
+
+[input]
+border   = { fg = "#d8a657" }
+title    = { fg = "#d8a657", bold = true }
+value    = { fg = "#d4be98" }
+selected = { bg = "#504945" }
+
+[cmp]
+border   = { fg = "#d8a657" }
+active   = { fg = "#282828", bg = "#a9b665", bold = true }
+inactive = { fg = "#d4be98" }
+
+[tasks]
+border  = { fg = "#d8a657" }
+title   = { fg = "#d8a657", bold = true }
+hovered = { fg = "#d3869b", bold = true }
+
+[help]
+border  = { fg = "#d8a657" }
+chord   = { fg = "#89b482" }
+action  = { fg = "#d4be98" }
+hovered = { fg = "#282828", bg = "#d8a657", bold = true }
+
+[filetype]
+rules = [
+	# Image
+	{ mime = "**/image/*", fg = "#d8a657" },
+	# Media
+	{ mime = "**/{audio,video}/*", fg = "#d3869b" },
+	# Archive
+	{ mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#ea6962" },
+	# Document
+	{ mime = "**/application/{pdf,doc,rtf}", fg = "#89b482" },
+	# Virtual file system
+	{ mime = "vfs/{absent,stale}", fg = "#7c6f64" },
+	# Special file
+	{ url = "*", is = "orphan", fg = "#282828", bg = "#ea6962" },
+	{ url = "*", is = "exec",   fg = "#a9b665" },
+	# Dummy file
+	{ url = "*",  is = "dummy", fg = "#282828", bg = "#ea6962" },
+	{ url = "*/", is = "dummy", fg = "#282828", bg = "#ea6962" },
+	# Fallback
+	{ url = "*/", fg = "#7daea3" },
+	{ url = "*",  fg = "#d4be98" },
+]

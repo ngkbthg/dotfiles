@@ -4,11 +4,11 @@
   <property name="configver" type="int" value="2"/>
   <property name="panels" type="array">
     <value type="int" value="1"/>
-    <property name="dark-mode" type="bool" value="false"/>
+    <property name="dark-mode" type="bool" value="true"/>
     <property name="panel-1" type="empty">
       <property name="position" type="string" value="p=8;x=683;y=754"/>
       <property name="length" type="uint" value="100"/>
-      <property name="position-locked" type="bool" value="false"/>
+      <property name="position-locked" type="bool" value="true"/>
       <property name="icon-size" type="uint" value="16"/>
       <property name="size" type="uint" value="26"/>
       <property name="plugin-ids" type="array">
@@ -39,7 +39,10 @@
   <property name="plugins" type="empty">
     <property name="plugin-1" type="string" value="applicationsmenu">
       <property name="button-title" type="string" value="Start"/>
-      <property name="button-icon" type="string" value="cachyos"/>
+      <property name="button-icon" type="string" value="cachy-update-light"/>
+      <property name="show-generic-names" type="bool" value="false"/>
+      <property name="show-menu-icons" type="bool" value="true"/>
+      <property name="show-button-title" type="bool" value="true"/>
     </property>
     <property name="plugin-2" type="string" value="tasklist">
       <property name="grouping" type="uint" value="1"/>
@@ -52,6 +55,8 @@
     <property name="plugin-6" type="string" value="systray">
       <property name="square-icons" type="bool" value="true"/>
       <property name="known-legacy-items" type="array">
+        <value type="string" value="wi-fi network connection “nha vuon loi ha” active: nha vuon loi ha (70%)"/>
+        <value type="string" value="wi-fi network connection “nha vuon loi ha” active: nha vuon loi ha (72%)"/>
         <value type="string" value="wi-fi network connection “nha vuon loi ha” active: nha vuon loi ha (75%)"/>
         <value type="string" value="fcitx5 tray window"/>
         <value type="string" value="warp-taskbar"/>
@@ -65,12 +70,23 @@
         <value type="string" value="networkmanager applet"/>
       </property>
       <property name="known-items" type="array">
+        <value type="string" value="nm-applet"/>
+        <value type="string" value="input-remapper"/>
+        <value type="string" value="blueman"/>
         <value type="string" value="hBiu-ZrKQ-"/>
         <value type="string" value="systray"/>
         <value type="string" value="NetBird"/>
         <value type="string" value="Cachy-Update"/>
         <value type="string" value="Fcitx"/>
         <value type="string" value="Arch-Update"/>
+      </property>
+      <property name="hidden-items" type="array">
+        <value type="string" value="systray"/>
+        <value type="string" value="input-remapper"/>
+        <value type="string" value="Cachy-Update"/>
+        <value type="string" value="Arch-Update"/>
+        <value type="string" value="hBiu-ZrKQ-"/>
+        <value type="string" value="NetBird"/>
       </property>
     </property>
     <property name="plugin-8" type="string" value="clock">

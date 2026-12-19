@@ -2,7 +2,7 @@
 
 <channel name="xsettings" version="1.0">
   <property name="Net" type="empty">
-    <property name="ThemeName" type="string" value="adw-gtk3"/>
+    <property name="ThemeName" type="string" value="Gruvbox-Material-Dark-HIDPI"/>
     <property name="IconThemeName" type="string" value="Gruvbox-Material-Dark"/>
     <property name="DoubleClickTime" type="empty"/>
     <property name="DoubleClickDistance" type="empty"/>
