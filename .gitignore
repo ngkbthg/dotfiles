@@ -61,6 +61,13 @@
 !.pekwm/
 !.pekwm/**
 
+# Whitelist local scripts
+!.local/
+.local/*
+!.local/bin/
+.local/bin/*
+!.local/bin/yazi
+
 # Re-ignore runtime/cache/junk files inside whitelisted folders
 *.bak
 *.tmp

@@ -1,0 +1,37 @@
+#!/bin/sh
+set -eu
+
+SRC="/usr/bin/yazi"
+CACHE_DIR="${XDG_CACHE_HOME:-$HOME/.cache}/yazi-squared"
+BIN="$CACHE_DIR/yazi"
+STAMP="$CACHE_DIR/stamp"
+
+cur_stamp="$(stat -c '%Y:%s' "$SRC" 2>/dev/null || true)"
+old_stamp=""
+[ -r "$STAMP" ] && old_stamp="$(cat "$STAMP" 2>/dev/null || true)"
+
+if [ ! -x "$BIN" ] || [ "$cur_stamp" != "$old_stamp" ]; then
+    mkdir -p "$CACHE_DIR"
+    tmp="$CACHE_DIR/yazi.tmp.$$"
+    if python3 - "$SRC" "$tmp" <<'PY'
+import os, sys
+src, dst = sys.argv[1], sys.argv[2]
+data = open(src, "rb").read()
+old = "╭╮╰╯".encode("utf-8")
+new = "┌┐└┘".encode("utf-8")
+if data.count(old) != 1:
+    sys.exit(1)
+with open(dst, "wb") as f:
+    f.write(data.replace(old, new, 1))
+os.chmod(dst, 0o755)
+PY
+    then
+        mv -f "$tmp" "$BIN"
+        printf '%s\n' "$cur_stamp" > "$STAMP"
+    else
+        rm -f "$tmp"
+        exec "$SRC" "$@"
+    fi
+fi
+
+exec "$BIN" "$@"
