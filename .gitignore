@@ -7,8 +7,6 @@
 .config/*
 
 # Whitelist safe .config entries
-!.config/Kvantum/
-!.config/Kvantum/**
 !.config/alacritty/
 !.config/alacritty/**
 !.config/btop/
@@ -21,8 +19,6 @@
 !.config/fcitx5/**
 !.config/fish/
 !.config/fish/**
-!.config/flameshot/
-!.config/flameshot/**
 !.config/foot/
 !.config/foot/**
 !.config/gtk-2.0/
@@ -37,25 +33,14 @@
 !.config/luciole/**
 !.config/mango/
 !.config/mango/**
-!.config/micro/
-!.config/micro/**
 !.config/noctalia/
 !.config/noctalia/**
-!.config/nvim/
-!.config/nvim/**
 !.config/nwg-look/
 !.config/nwg-look/**
 !.config/pacseek/
 !.config/pacseek/**
-!.config/picom.conf
 !.config/psd/
 !.config/psd/**
-!.config/qt5ct/
-!.config/qt5ct/**
-!.config/qt6ct/
-!.config/qt6ct/**
-!.config/sakura/
-!.config/sakura/**
 !.config/umbriel/
 !.config/umbriel/**
 !.config/xdg-desktop-portal/
@@ -67,8 +52,6 @@
 !.config/xsettingsd/**
 !.config/yazi/
 !.config/yazi/**
-!.config/zellij/
-!.config/zellij/**
 
 # Whitelist Waterfox CSS, Sidebery CSS, and Firefox Color link
 !waterfox/
