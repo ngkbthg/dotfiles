@@ -2,10 +2,10 @@
 # use, sell or distribute for any purpose, commercial or non-commercial, and by
 # any means.
 
-$BROWSER="firefox"
-$EDITOR="xedit"
-$FILEMANAGER="worker"
-$TERM="xterm -fn fixed +sb -bg white -fg black"
+$BROWSER="waterfox"
+$EDITOR="alacritty -e helix"
+$FILEMANAGER="luciole"
+$TERM="alacritty"
 
 # Used in MoveResize section of keys, change to make keyboard driven move and
 # resize increments change.

@@ -18,84 +18,76 @@ Global {
 	# Environment
 	KeyPress = "Ctrl Mod1 Space" { Actions = "Exec $_PEKWM_SCRIPT_PATH/pekwm_toggle_kbd_layout.sh" }
 
-        # Moving in frames
-        KeyPress = "Mod1 Tab" { Actions = "NextFrameMRU TempRaise" }
-        KeyPress = "Mod1 Shift Tab" { Actions = "PrevFrameMRU TempRaise" }
-        KeyPress = "Mod1 Ctrl Tab" { Actions = "NextFrame EndRaise" }
-        KeyPress = "Mod1 Ctrl Shift Tab" { Actions = "PrevFrame EndRaise" }
-        KeyPress = "Mod4 Tab" { Actions = "ActivateClientRel 1" }
-        KeyPress = "Mod4 Shift Tab" { Actions = "ActivateClientRel -1" }
-        KeyPress = "Mod4 Ctrl Right" { Actions = "MoveClientRel 1" }
-        KeyPress = "Mod4 Ctrl Left" { Actions = "MoveClientRel -1" }
-        KeyPress = "Mod4 Left" { Actions = "FocusDirectional Left" }
-        KeyPress = "Mod4 Right" { Actions = "FocusDirectional Right" }
-        KeyPress = "Mod4 Up" { Actions = "FocusDirectional Up" }
-        KeyPress = "Mod4 Down" { Actions = "FocusDirectional Down" }
-        # Moving in workspaces
-        KeyPress = "Ctrl Mod1 Left" { Actions = "GotoWorkspace Left" }
-        KeyPress = "Ctrl Mod1 Right" { Actions = "GotoWorkspace Right" }
-        KeyPress = "Ctrl Mod1 Up" { Actions = "GotoWorkspace Up" }
-        KeyPress = "Ctrl Mod1 Down" { Actions = "GotoWorkspace Down" }
-        KeyPress = "Ctrl Mod4 Shift Left" { Actions = "GotoWorkspace LeftN" }
-        KeyPress = "Ctrl Mod4 Shift Right" { Actions = "GotoWorkspace RightN" }
-        KeyPress = "Mod4 1" { Actions = "GotoWorkspace 1" }
-        KeyPress = "Mod4 2" { Actions = "GotoWorkspace 2" }
-        KeyPress = "Mod4 3" { Actions = "GotoWorkspace 3" }
-        KeyPress = "Mod4 4" { Actions = "GotoWorkspace 4" }
-        KeyPress = "Mod4 5" { Actions = "GotoWorkspace 5" }
-        KeyPress = "Mod4 6" { Actions = "GotoWorkspace 6" }
-        KeyPress = "Mod4 7" { Actions = "GotoWorkspace 7" }
-        KeyPress = "Mod4 8" { Actions = "GotoWorkspace 8" }
-        KeyPress = "Mod4 9" { Actions = "GotoWorkspace 9" }
-        KeyPress = "Ctrl Mod1 Shift Left" { Actions = "SendToWorkspace Next KeepFocus; GoToWorkspace Next" }
-        KeyPress = "Ctrl Mod1 Shift Right" { Actions = "SendToWorkspace Prev KeepFocus; GoToWorkspace Prev" }
-        KeyPress = "Ctrl Mod1 Shift Up" { Actions = "SendToWorkspace NextV KeepFocus; GoToWorkspace NextV" }
-        KeyPress = "Ctrl Mod1 Shift Down" { Actions = "SendToWorkspace PrevV KeepFocus; GoToWorkspace PrevV" }
-        KeyPress = "Mod4 Shift 1" { Actions = "SendToWorkspace 1" }
-        KeyPress = "Mod4 Shift 2" { Actions = "SendToWorkspace 2" }
-        KeyPress = "Mod4 Shift 3" { Actions = "SendToWorkspace 3" }
-        KeyPress = "Mod4 Shift 4" { Actions = "SendToWorkspace 4" }
-        KeyPress = "Mod4 Shift 5" { Actions = "SendToWorkspace 5" }
-        KeyPress = "Mod4 Shift 6" { Actions = "SendToWorkspace 6" }
-        KeyPress = "Mod4 Shift 7" { Actions = "SendToWorkspace 7" }
-        KeyPress = "Mod4 Shift 8" { Actions = "SendToWorkspace 8" }
-        KeyPress = "Mod4 Shift 9" { Actions = "SendToWorkspace 9" }
-        # Simple window management
-        KeyPress = "Mod4 Shift V" { Actions = "Toggle Maximized False True" }
-        KeyPress = "Mod4 M" { Actions = "Toggle Maximized True True" }
-        KeyPress = "Mod4 Shift U" { Actions = "SetGeometry 50%x50% current HonourStrut" }
-        KeyPress = "Mod4 Shift Z" { Actions = "SetGeometry 50%x100% current HonourStrut" }
-        KeyPress = "Mod4 Shift H" { Actions = "SetGeometry 100%x50% current HonourStrut" }
-        KeyPress = "Mod4 G" { Actions = "Maxfill True True" }
-        KeyPress = "Mod4 F" { Actions = "Toggle FullScreen" }
-        KeyPress = "Mod4 Return" { Actions = "MoveResize" }
-        KeyPress = "Mod4 Shift Left" { Actions = "FillEdge LeftEdge 40" }
-        KeyPress = "Mod4 Shift Right" { Actions = "FillEdge RightEdge 40" }
-        KeyPress = "Mod4 Shift Up" { Actions = "FillEdge TopEdge 50" }
-        KeyPress = "Mod4 Shift Down" { Actions = "FillEdge BottomEdge 50" }
-        KeyPress = "Mod4 Q" { Actions = "Close" }
-        KeyPress = "Mod4 S" { Actions = "Toggle Shaded" }
-        KeyPress = "Mod4 I" { Actions = "Toggle Iconified" }
-        # Marking
-        KeyPress = "Mod4 Z" { Actions = "Toggle Marked" }
-        KeyPress = "Mod4 A" { Actions = "AttachMarked" }
-        # Tagging
-        KeyPress = "Mod4 T" { Actions = "Toggle Tagged False" }
-        # Menus
-        KeyPress = "Mod4 R" { Actions = "ShowMenu Root" }
-        KeyPress = "Mod4 W" { Actions = "ShowMenu Window" }
-        KeyPress = "Mod4 L" { Actions = "ShowMenu Goto" }
-        KeyPress = "Mod4 C" { Actions = "ShowMenu GotoClient" }
-        KeyPress = "Mod4 Shift I" { Actions = "ShowMenu Icon" }
-        KeyPress = "Mod4 X" { Actions = "HideAllMenus" }
-        # External Commands
-        KeyPress = "Mod1 Print" { Actions = "Exec pekwm_screenshot" }
-        KeyPress = "Mod4 E" { Actions = "Exec $TERM" }
-        # Pekwm control
-        KeyPress = "Ctrl Mod1 Delete" { Actions = "Reload" }
-        KeyPress = "Mod4 D" { Actions = "ShowCmdDialog" }
-        KeyPress = "Mod4 V" { Actions = "ShowSearchDialog" }
-        KeyPress = "Mod4 H" { Actions = "Toggle HarbourHidden" }
+	# Applications (synced from mangowc)
+	KeyPress = "Mod4 Return" { Actions = "Exec $TERM" }
+	KeyPress = "Mod4 E" { Actions = "Exec $FILEMANAGER" }
+	KeyPress = "Mod4 W" { Actions = "Exec $BROWSER" }
+	KeyPress = "Mod4 M" { Actions = "Exec spotify" }
+	KeyPress = "Mod4 X" { Actions = "Exec $EDITOR" }
+	KeyPress = "Mod4 A" { Actions = "Exec antigravity" }
+	KeyPress = "Mod4 L" { Actions = "Exec localsend" }
+	KeyPress = "Mod4 Q" { Actions = "Close" }
+
+	# Launcher / Session / Reload
+	KeyPress = "Mod4 Space" { Actions = "Exec xfce4-appfinder" }
+	KeyPress = "Mod4 Shift Q" { Actions = "Exec xfce4-session-logout" }
+	KeyPress = "Mod4 R" { Actions = "Reload" }
+
+	# Screenshots
+	KeyPress = "Print" { Actions = "Exec xfce4-screenshooter -r" }
+	KeyPress = "Shift Print" { Actions = "Exec xfce4-screenshooter -f" }
+	KeyPress = "Mod1 Print" { Actions = "Exec xfce4-screenshooter -w" }
+
+	# Moving in frames & focus
+	KeyPress = "Mod1 Tab" { Actions = "NextFrameMRU TempRaise" }
+	KeyPress = "Mod1 Shift Tab" { Actions = "PrevFrameMRU TempRaise" }
+	KeyPress = "Mod4 Tab" { Actions = "ActivateClientRel 1" }
+	KeyPress = "Mod4 Shift Tab" { Actions = "ActivateClientRel -1" }
+	KeyPress = "Mod4 Ctrl Right" { Actions = "MoveClientRel 1" }
+	KeyPress = "Mod4 Ctrl Left" { Actions = "MoveClientRel -1" }
+	KeyPress = "Mod4 Left" { Actions = "FocusDirectional Left" }
+	KeyPress = "Mod4 Right" { Actions = "FocusDirectional Right" }
+	KeyPress = "Mod4 Up" { Actions = "FocusDirectional Up" }
+	KeyPress = "Mod4 Down" { Actions = "FocusDirectional Down" }
+
+	# Moving in workspaces
+	KeyPress = "Ctrl Mod1 Left" { Actions = "GotoWorkspace Left" }
+	KeyPress = "Ctrl Mod1 Right" { Actions = "GotoWorkspace Right" }
+	KeyPress = "Ctrl Mod1 Up" { Actions = "GotoWorkspace Up" }
+	KeyPress = "Ctrl Mod1 Down" { Actions = "GotoWorkspace Down" }
+	KeyPress = "Mod4 1" { Actions = "GotoWorkspace 1" }
+	KeyPress = "Mod4 2" { Actions = "GotoWorkspace 2" }
+	KeyPress = "Mod4 3" { Actions = "GotoWorkspace 3" }
+	KeyPress = "Mod4 4" { Actions = "GotoWorkspace 4" }
+	KeyPress = "Mod4 5" { Actions = "GotoWorkspace 5" }
+	KeyPress = "Mod4 6" { Actions = "GotoWorkspace 6" }
+	KeyPress = "Mod4 7" { Actions = "GotoWorkspace 7" }
+	KeyPress = "Mod4 8" { Actions = "GotoWorkspace 8" }
+	KeyPress = "Mod4 9" { Actions = "GotoWorkspace 9" }
+	KeyPress = "Mod4 Shift 1" { Actions = "SendToWorkspace 1" }
+	KeyPress = "Mod4 Shift 2" { Actions = "SendToWorkspace 2" }
+	KeyPress = "Mod4 Shift 3" { Actions = "SendToWorkspace 3" }
+	KeyPress = "Mod4 Shift 4" { Actions = "SendToWorkspace 4" }
+	KeyPress = "Mod4 Shift 5" { Actions = "SendToWorkspace 5" }
+	KeyPress = "Mod4 Shift 6" { Actions = "SendToWorkspace 6" }
+	KeyPress = "Mod4 Shift 7" { Actions = "SendToWorkspace 7" }
+	KeyPress = "Mod4 Shift 8" { Actions = "SendToWorkspace 8" }
+	KeyPress = "Mod4 Shift 9" { Actions = "SendToWorkspace 9" }
+
+	# Window state & tiling
+	KeyPress = "Mod4 F" { Actions = "Toggle Maximized True True" }
+	KeyPress = "Mod4 Shift F" { Actions = "Toggle FullScreen" }
+	KeyPress = "Mod4 I" { Actions = "Toggle Iconified" }
+	KeyPress = "Mod4 Shift I" { Actions = "ShowMenu Icon" }
+	KeyPress = "Mod4 O" { Actions = "Toggle AlwaysOnTop" }
+	KeyPress = "Mod4 G" { Actions = "Toggle Sticky" }
+	KeyPress = "Mod4 S" { Actions = "Toggle Shaded" }
+	KeyPress = "Mod4 D" { Actions = "ShowCmdDialog" }
+	KeyPress = "Mod4 V" { Actions = "ShowSearchDialog" }
+	KeyPress = "Mod4 Shift Left" { Actions = "FillEdge LeftEdge 40" }
+	KeyPress = "Mod4 Shift Right" { Actions = "FillEdge RightEdge 40" }
+	KeyPress = "Mod4 Shift Up" { Actions = "FillEdge TopEdge 50" }
+	KeyPress = "Mod4 Shift Down" { Actions = "FillEdge BottomEdge 50" }
 
 # - - ----------------------------------------------- - -
 # CHAINS. These give you access to just about everything.
@@ -269,12 +261,13 @@ Global {
                 Keypress = "F" { Actions = "Toggle Skip FocusToggle" }
                 Keypress = "S" { Actions = "Toggle Skip Snap" }
         }
-	# Audio/Playback control
-	Keypress = "XF86AudioPrev" { Actions = "Exec $_PEKWM_SCRIPT_PATH/pekwm_audio_ctrl.sh prev" }
+	# Audio/Playback & Brightness control
 	Keypress = "XF86AudioPrev" { Actions = "Exec $_PEKWM_SCRIPT_PATH/pekwm_audio_ctrl.sh prev" }
 	Keypress = "XF86AudioNext" { Actions = "Exec $_PEKWM_SCRIPT_PATH/pekwm_audio_ctrl.sh next" }
 	Keypress = "XF86AudioPlay" { Actions = "Exec $_PEKWM_SCRIPT_PATH/pekwm_audio_ctrl.sh playpause" }
-	Keypress = "XF86AudioMute" { Actions = "Exec $_PEKWM_SCRIPT_PATH/pekwm_audio_ctrl.sh vmute" }
-	Keypress = "XF86AudioLowerVolume" { Actions = "Exec $_PEKWM_SCRIPT_PATH/pekwm_audio_ctrl.sh vdown" }
-	Keypress = "XF86AudioRaiseVolume" { Actions = "Exec $_PEKWM_SCRIPT_PATH/pekwm_audio_ctrl.sh vup" }
+	Keypress = "XF86AudioMute" { Actions = "Exec wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle" }
+	Keypress = "XF86AudioLowerVolume" { Actions = "Exec wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-" }
+	Keypress = "XF86AudioRaiseVolume" { Actions = "Exec wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+" }
+	Keypress = "XF86MonBrightnessUp" { Actions = "Exec brightnessctl set +5%" }
+	Keypress = "XF86MonBrightnessDown" { Actions = "Exec brightnessctl set 5%-" }
 }
