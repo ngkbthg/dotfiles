@@ -9,6 +9,7 @@
 # Whitelist safe .config entries
 !.config/alacritty/
 !.config/alacritty/**
+!.config/brave-origin-flags.conf
 !.config/btop/
 !.config/btop/**
 !.config/cava/
@@ -27,6 +28,7 @@
 !.config/gtk-3.0/**
 !.config/gtk-4.0/
 !.config/gtk-4.0/**
+!.config/helium-browser-flags.conf
 !.config/helix/
 !.config/helix/**
 !.config/luciole/
